@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#166554"><title>保护围栏通行图 · 古树名木巡查</title><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="stylesheet" href="./desk.css">
+</head><body><main><header><a href="/fence">围栏管理</a><a href="./index.html">现场观察</a><h1>保护围栏通行图</h1><p>按实际入口查看可办理树位与受影响路段。封闭入口只可围栏外目检，不得进入封闭区。</p></header>
+<output id="status" aria-live="polite"></output>
+
+<section id="context">
+  <div class="controls">
+    <div>
+      <h2>本机</h2>
+      <label class="inline"
+        >使用哪部手机
+        <select id="device"></select>
+      </label>
+      <small id="deviceNote"></small>
+    </div>
+    <div class="quota" id="quota"></div>
+  </div>
+</section>
+
+<section>
+  <h2>通行入口图</h2>
+  <div id="map"></div>
+</section>
+
+<section>
+  <h2>入口状态</h2>
+  <div id="entrances"></div>
+</section>
+
+<section>
+  <h2>受影响的巡查路段</h2>
+  <div id="segments"></div>
+</section>
+
+<section>
+  <h2>可办理树位（按实际入口）</h2>
+  <div id="groups"></div>
+</section>
+
+<section>
+  <div class="controls">
+    <h2>封闭入口 · 围栏外目检</h2>
+  </div>
+  <div id="closedVisual"></div>
+</section>
+
+<section>
+  <h2>养护负责人认可</h2>
+  <div id="approvals"></div>
+</section>
+
+<section>
+  <div class="controls">
+    <h2>闭园前汇总</h2>
+    <button id="report" class="secondary" type="button">生成汇总</button>
+  </div>
+  <div id="summary"><small>点「生成汇总」查看当天实到点、可关单树位与仍需补走的路段。</small></div>
+</section>
+</main><script type="module" src="./passage.js"></script></body></html>

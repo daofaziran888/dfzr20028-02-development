@@ -151,3 +151,103 @@ body main {
   max-width: 620px;
   padding-bottom: max(42px, env(safe-area-inset-bottom));
 }
+
+/* 保护围栏通行图 */
+h3 {
+  font-size: 16px;
+  margin: 18px 0 6px;
+  color: var(--accent);
+}
+.group.closed h3 {
+  color: #a2561b;
+}
+.warn {
+  color: #a2561b;
+  font-weight: 600;
+}
+.ok {
+  color: #176c46;
+  font-weight: 600;
+}
+p.warn,
+p.ok {
+  white-space: pre-line;
+}
+.quota {
+  font-weight: 700;
+  color: var(--accent);
+}
+.quota.warn {
+  color: #a22b28;
+}
+label.inline {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 600;
+  margin: 6px 0;
+}
+label.inline select {
+  width: auto;
+  min-width: 9em;
+}
+.controls button {
+  margin: 4px 6px 0 0;
+}
+header a + a {
+  margin-right: 14px;
+}
+.map-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.map-row:first-child {
+  border-top: 0;
+}
+.map-row.closed {
+  background: #fbf3e6;
+  border-radius: 8px;
+  padding-inline: 10px;
+}
+.map-gate {
+  flex: 0 0 4.6em;
+  font-weight: 700;
+  white-space: pre-line;
+  line-height: 1.35;
+}
+.map-row.closed .map-gate {
+  color: #a22b28;
+}
+.map-arrow {
+  color: var(--muted);
+}
+.map-trees {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+}
+.chip {
+  border: 1px solid var(--line);
+  background: #edf2ef;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 13px;
+}
+.chip.visual {
+  background: #fbf3e6;
+  border-color: #d8b98d;
+}
+.chip.done {
+  background: #dff0e5;
+  border-color: #8cbb99;
+  font-weight: 700;
+}
+.chip.closed {
+  background: #f6e3df;
+  border-color: #d8a59a;
+}

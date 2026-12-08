@@ -76,3 +76,5 @@ npm run build
 ## 工作台使用
 
 移动入口 /desk/index.html。使用 HTTPS 或 localhost 首次在线打开。草稿存于 localStorage，确认的日志存于 IndexedDB。支持定位、离线重开及 JSON 导出，数据按设备及站点保留。
+
+保护围栏通行图在 /desk/passage.html：按实际入口列出可办理树位、列出因入口封闭受影响的巡查路段，并记录目检 / 近查 / 补走。入口状态、名额与查看记录存在 localStorage 的 `ancient-tree-patrol:passage-v1`；规则实现集中在 `frontend/public/desk/passage-core.js`，页面只做展示。封闭入口不可进入，围栏外目检不计实到、不计近查；近查须先在本机领名额，并由同一部手机从同一开放入口完成。
